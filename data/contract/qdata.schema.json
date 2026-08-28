@@ -1,0 +1,62 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "KCPA 1차 웹앱 qdata",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "id",
+   "su",
+   "sl",
+   "n",
+   "st",
+   "ch",
+   "a",
+   "tb",
+   "rv"
+  ],
+  "additionalProperties": false,
+  "properties": {
+   "id": {
+    "type": "string",
+    "pattern": "^\\d{4}-\\d-[a-z-]+-\\d{1,2}$"
+   },
+   "su": {
+    "type": "string",
+    "minLength": 1
+   },
+   "sl": {
+    "type": "string",
+    "pattern": "^[a-z-]+$"
+   },
+   "n": {
+    "type": "integer",
+    "minimum": 1
+   },
+   "st": {
+    "type": "string",
+    "minLength": 5
+   },
+   "ch": {
+    "type": "array",
+    "minItems": 5,
+    "maxItems": 5,
+    "items": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "a": {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 5
+   },
+   "tb": {
+    "type": "boolean"
+   },
+   "rv": {
+    "type": "boolean"
+   }
+  }
+ }
+}
